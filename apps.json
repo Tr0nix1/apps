@@ -6,7 +6,7 @@
       "url": "https://pool.apk.aptoide.com/carolyne-silva/cm-aptoidetv-pt-542-72049303-6212d8ef0991eaf05b32f8f0141dadb8.apk",
       "mirror": "aptoid",
       "ver": "LATEST",
-      "category": "Маркети"
+      "category": "Маркеты"
     },
     {
       "title": "TELEVIZO PREMIUM",
@@ -26,7 +26,7 @@
     },
     {
       "title": "SEENA",
-      "description": "Кинотеатр с онлайн просмотром и торрентами ",
+      "description": "Кинотеатр с онлайн просмотром и встроенным торрентом",
       "url": "https://www.dropbox.com/scl/fi/xcbpthho26h6z3lbikbyh/Seena.apk?rlkey=4thwqp1ldtq4jccyh7tqfi0kl&st=z2x0b3t9&dl=1",
       "mirror": "seena",
       "ver": "2.0.0",
@@ -39,6 +39,70 @@
       "mirror": "Ylampa",
       "ver": "0.77",
       "category": "Кино"
-    }
+    },
+     {
+      "title": "Youtube",
+      "description": "Youtube последняя версия для ATV",
+      "url": "https://www.dropbox.com/scl/fi/5gqmhbgksc2fytm0ojsmu/YouTube-8.05.300-arm-1.apk?rlkey=gcai25xdt6tnqhp2e7gn236dq&st=yf0q2awc&dl=1",
+      "mirror": "youtube",
+      "ver": "3.20.55",
+      "category": "Ютуб"
+    },
+    {
+      "title": "BYEBYEDPI",
+      "description": " Обход для просмотра Ютуба (требуется настройка в видеоинструкции YOUTUBE.MP4 ",
+      "url": "https://www.dropbox.com/scl/fi/teapsce7cp1an1kxcsg1z/ByeByeDPI.apk?rlkey=ziki7jvze96sluj00jftkqaac&st=84kqpi3y&dl=1",
+      "mirror": "byebyedpi",
+      "ver": "2.0.0",
+      "category": "Ютуб"
+    },
+    {
+      "title": "TORRSERVE для YLAMPA",
+      "description": "Torrserve для YLAMPA для просмотра торрентов (требуется настройка в видеоинструкции TORRSERVE.MP4 ",
+      "url": "https://www.dropbox.com/scl/fi/ljied1p37qoibnj2xllqq/TorrServe_MatriX.apk?rlkey=mvudkkdufkrp98q3hjnn34fs0&st=taban60f&dl=1",
+      "mirror": "torrserve",
+      "ver": "0.77",
+      "category": "Кино"
+    },
+    {
+      "title": "ЗАЛИПАЙ",
+      "description": "Кинотеатр с онлайн просмотром и встроенным торрентом",
+      "url": "https://www.dropbox.com/scl/fi/fa9c5jxe5ay2k5jwnu0jk/zalipay.apk?rlkey=7fokd3z6axbrdzy3825k6lf5b&st=54xk5eh9&dl=0",
+      "mirror": "залипай",
+      "ver": "0.77",
+      "category": "Кино"
+    },
+    {
+      "title": "VIMU медиапроигрыватель",
+      "description": "Проигрыватель видео для YLAMPA и остальных если требуется",
+      "url": "https://www.dropbox.com/scl/fi/8gwjty5ce8z8p19zgwgyh/Vimu.apk?rlkey=8po71rb5o260qamz6n6ergi2p&st=40inv8jc&dl=1",
+      "mirror": "VIMU",
+      "ver": "0.77",
+      "category": "Кино"
+    },
+     {
+      "title": "PEERSTV",
+      "description": "Приложение с каналами тв",
+      "url": "https://www.dropbox.com/scl/fi/3b4rt13qgwya5vl4ytebu/Peers.TV.apk?rlkey=6za1r8f4i9axuy8svfjyc0qa3&st=mu2hirn7&dl=1",
+      "mirror": "peers",
+      "ver": "3.20.55",
+      "category": "Каналы ТВ"
+    },
+    {
+      "title": "MOETV",
+      "description": " Приложение с тв каналами ",
+      "url": "https://www.dropbox.com/scl/fi/e3laysw7yath5n6tcvq5o/MoeTV.apk?rlkey=25f9daak878i9u4kum71htfo6&st=dy0hqkgb&dl=1",
+      "mirror": "moetv",
+      "ver": "2.0.0",
+      "category": "Каналы ТВ"
+    },
+    {
+      "title": "PANDAVISION",
+      "description": "Приложение с встроенными каналами от различных провайдеров ",
+      "url": "https://www.dropbox.com/scl/fi/65hxyfgzeueh1beis8pju/Panda-Vision-v5.0.apk?rlkey=sr21a6e0wo79bzngshpd3fnuz&st=oirqcc9q&dl=1",
+      "mirror": "pandavision",
+      "ver": "0.77",
+      "category": "Каналы ТВ"
+      }
   ]
 }
