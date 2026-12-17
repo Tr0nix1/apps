@@ -1,15 +1,6 @@
 {
   "apps": [
     {
-      "title": "Aptoid TV",
-      "description": "Алтернативен маркет приложений если нет Google Play (или не работает).",
-      "url": "https://www.dropbox.com/scl/fi/2cqw5xfec1w0hmexystkt/Aptoide-TV.apk?rlkey=yaf4tybwmnray5qgbtafyuxd4&st=llz3t1p9&dl=1",
-      "app_review": "https://youtube.com/watch?v=jdGk1RvPm7c",
-      "mirror": "aurora",
-      "category": "Маркети",
-      "ver": "LATEST"
-    },
-    {
       "title": "Aptoide ATV ",
       "description": "Алтернативен маркет приложений если нет Google Play (или не работает)",
       "url": "https://pool.apk.aptoide.com/carolyne-silva/cm-aptoidetv-pt-542-72049303-6212d8ef0991eaf05b32f8f0141dadb8.apk",
@@ -21,31 +12,31 @@
       "title": "TELEVIZO PREMIUM",
       "description": "IPTV плеер с разблокированным премиумом",
       "url": "https://www.dropbox.com/scl/fi/3jba865k5lazm13jfd6h8/Televizo-premium.apk?rlkey=t3nfs3nupru89hb7dtrhmh5n3&st=511u829n&dl=1",
-      "mirror": "aptoideatvfireos",
-      "category": "Маркети",
+      "mirror": "televizo",
+      "category": "IPTV плееры",
       "ver": "5.1.2"
     },
     {
-      "title": "APKPure TV",
-      "description": "APKPure App е алтернативен маркет за приложения.Програмата ви позволява да търсите APK файлове на игри и приложения и да ги инсталирате на вашето устройство, без да използвате официалния магазин на Google Play.\nВъзможности:\n— Добър дизайн и малък размер на приложението;\n— Разделяне на игри и приложения в различни категории: популярни, препоръчани, игри, приложения, актуализации (за вашето устройство);\n— Търсене по име на игра, приложение, разработчик;\n- Изтегляне на приложения, които може да не са стандартни (в Google Play) за вашата страна;\n— Доста бързо изтегляне на APK файлове и проста инсталация.\n 🖲️ТРЯБВА МИШКА",
-      "url": "https://www.dropbox.com/scl/fi/xjwnaj04ac6ztyqikeh2a/APKPure-3.20.55-arm-v7a-fix.apk?rlkey=zn3h2mgqqw026la2zwlz1fa43&dl=1",
-      "mirror": "APKPure",
+      "title": "LIFT",
+      "description": "Кинотеатр с онлайн просмотром",
+      "url": "https://www.dropbox.com/scl/fi/t80hswazd41xc596cpjr0/Lift.apk?rlkey=l4p6v6ozh3yj0avel3fjcgb9f&st=c89in623&dl=1",
+      "mirror": "lift",
       "ver": "3.20.55",
-      "category": "Маркети"
+      "category": "Кино"
     },
     {
-      "title": "Viewbox",
-      "description": "​✳️  ViewBox е популярно, леко онлайн кино за вашия Android TV. Безплатен достъп до добра база данни с качествено съдържание.\n✳️ ViewBox е мощно и лесно за използване приложение за гледане на онлайн медии за Android TV и декодери.\n✳️ Инсталирайки приложението на вашето устройство, ще получите достъп до огромен брой популярни филми, сериали, анимационни филми с отлично качество.\n✳️ Има възможност за изтегляне с избор на качество на видеото ( от 144 до 2160 ).\n✳️ Оригинал + Мод без реклами.\n⭐️ ВАЖНО\n⚠️ PS Ако при стартиране пише като: няма интернет (или нещо подобно), след това отидете на НАСТРОЙКИ ➡️ ИЗПОЛЗВАЙТЕ ПРИНУДИТЕЛНО ДРУГ DNS ➡️ отметка ☑️",
-      "url": "https://www.dropbox.com/scl/fi/h914y8l4e9e5y8fodc7cm/Viewbox-2.0.0-alpha-8.apk?rlkey=nws67uctv3h6lczt6sqwd6i3h&dl=1",
-      "mirror": "viewbox",
+      "title": "SEENA",
+      "description": "Кинотеатр с онлайн просмотром и торрентами ",
+      "url": "https://www.dropbox.com/scl/fi/xcbpthho26h6z3lbikbyh/Seena.apk?rlkey=4thwqp1ldtq4jccyh7tqfi0kl&st=z2x0b3t9&dl=1",
+      "mirror": "seena",
       "ver": "2.0.0",
       "category": "Кино"
     },
     {
-      "title": "New Digital Release",
-      "description": "Актуализираната версия на NDR за Android TV",
-      "url": "https://www.dropbox.com/scl/fi/kk7bl9i93dfd6ymamiba9/NewDigitalReleases-0.77-Pro.apk?rlkey=wqa7uk94fhutajacowmzib2cw&dl=1",
-      "mirror": "NewDigitalRelease",
+      "title": "YLAMPA",
+      "description": "Кинотеатр с онлайн и торрент просмотром огромный выбор",
+      "url": "https://www.dropbox.com/scl/fi/uatsg7gillhbtzqovuh4v/YLAMPA.apk?rlkey=2ontnsyf28n5xhb9tmx4mwhjy&st=h0mq5i35&dl=1",
+      "mirror": "Ylampa",
       "ver": "0.77",
       "category": "Кино"
     }
