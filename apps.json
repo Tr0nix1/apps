@@ -103,14 +103,6 @@
       "mirror": "pandavision",
       "ver": "0.77",
       "category": "Каналы ТВ"
-    },
-    {
-      "title": "Караоке Smule premium",
-      "description": "Возможно не поддерживаться на вашем устройстве (проверяйте)",
-      "url": "https://www.dropbox.com/scl/fi/tcaoexa5cfl1az0qspcin/Smule-Pro-v12.2.5.apk?rlkey=lgf3jgecd918xtlgdugihqeb9&st=z7wdbafu&dl=1",
-      "mirror": "SMULE",
-      "ver": "0.77",
-      "category": "Караоке"
     }
   ]
 }
