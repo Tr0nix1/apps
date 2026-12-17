@@ -1,26 +1,26 @@
 {
   "apps": [
     {
-      "title": "Aurora store LATEST",
-      "description": "Алтернативен маркет за приложения, който се свързва на заден фон с Google Play.",
-      "url": "https://www.auroraoss.com/downloads/AuroraStore/Latest/latest.apk",
+      "title": "Aptoid TV",
+      "description": "Алтернативен маркет приложений если нет Google Play (или не работает).",
+      "url": "https://www.dropbox.com/scl/fi/2cqw5xfec1w0hmexystkt/Aptoide-TV.apk?rlkey=yaf4tybwmnray5qgbtafyuxd4&st=llz3t1p9&dl=1",
       "app_review": "https://youtube.com/watch?v=jdGk1RvPm7c",
       "mirror": "aurora",
       "category": "Маркети",
       "ver": "LATEST"
     },
     {
-      "title": "Aptoide ATV LATEST",
-      "description": "Адаптиран за ATV алтернативен Маркет за приложения",
+      "title": "Aptoide ATV ",
+      "description": "Алтернативен маркет приложений если нет Google Play (или не работает)",
       "url": "https://pool.apk.aptoide.com/carolyne-silva/cm-aptoidetv-pt-542-72049303-6212d8ef0991eaf05b32f8f0141dadb8.apk",
       "mirror": "aptoid",
       "ver": "LATEST",
       "category": "Маркети"
     },
     {
-      "title": "Universal Aptoide ATV/FireOS",
-      "description": "Aptoide TV ви предлага магазин за приложения, който предлага съдържание с богато потребителско изживяване, оптимизирано за устройства с по-голям екран, като телевизори с висока разделителна способност. Да, това означава, че можете да използвате Aptoide не само в мобилните си устройства, но и от комфорта на дивана си.",
-      "url": "https://www.dropbox.com/scl/fi/143vj5lihhoohzj66aai2/AptoideTV-5.1.2.apk?rlkey=y5nusi99knjg574xq9obhe0hz&dl=1",
+      "title": "TELEVIZO PREMIUM",
+      "description": "IPTV плеер с разблокированным премиумом",
+      "url": "https://www.dropbox.com/scl/fi/3jba865k5lazm13jfd6h8/Televizo-premium.apk?rlkey=t3nfs3nupru89hb7dtrhmh5n3&st=511u829n&dl=1",
       "mirror": "aptoideatvfireos",
       "category": "Маркети",
       "ver": "5.1.2"
