@@ -1,40 +1,88 @@
 {
-  "links": [
-    {
-      "title": "Сайт Alex.Strannik",
-      "description": "Моды приложений для Android",
-      "url": "https://strannikmodz.me/",
-      "category": "Ссылки"
-    },
-    {
-      "title": "Android TV для \"чайников\"",
-      "description": "Телеграмм канал с обучающими роликами (TorrServe, LAMPA, NUM и многое другое) от DrAdler.",
-      "url": "https://t.me/DrAdler_ATV",
-      "category": "Ссылки"
-    },
-    {
-      "title": "Android TV + Free TV ЧАТ",
-      "description": "Телеграмм канал. 🌟 Группа создана для любителей IPTV 🌟 Свой плайлист и моды",
-      "url": "https://t.me/freeneo_net/15956",
-      "category": "Ссылки"
-    },
-    {
-      "title": "🄸🄿🅃🅅 🅂🄷🄰🅁🄴🄳",
-      "description": "Телеграмм канал.🌟 Группа создана для любителей IPTV 🌟 Свой плайлист и моды",
-      "url": "https://t.me/iptv_shared/23462",
-      "category": "Ссылки"
-    },
-    {
-      "title": "VASILY TV BOX - Модификация Прошивок ",
-      "description": "Все о TV Box и около...",
-      "url": "https://t.me/+XHC5Hb7tRoo5NWQ0",
-      "category": "Ссылки"
-    },
-    {
-      "title": "TOX-1/х/... TV-box",
-      "description": "О тв-боксе Тох-1/2/3/4 и около... ",
-      "url": "https://t.me/freeneo_net/15956",
-      "category": "Ссылки"
+    "links": [
+        {
+      		"title": "Сайт Alex.Strannik",
+      		"description": "Моды приложений для Android.",
+      		"url": "https://strannikmodz.me/",
+      		"category": "Ссылки"
+    	},
+        {
+            "title": "Телеграмм канал Strannik|ModZ",
+            "description": "Самые лёгкие и безопасные моды для Android.",
+            "url": "https://t.me/alexstranniklite",
+            "category": "Ссылки"
+        },
+    	{
+      		"title": "Телеграмм канал Android TV для «чайников»",
+      		"description": "Телеграмм канал с обучающими роликами (TorrServe, LAMPA, NUM и многое другое) от DrAdler.",
+      		"url": "https://t.me/DrAdler_ATV",
+      		"category": "Ссылки"
+    	},
+        {
+            "title": "Телеграмм канал HDVB Movie",
+            "description": "Обзор лучших кино приложений 2023 года для онлайн просмотра кино и сериалов, на iOS, Android TV, Smart TV Box, Windows. Все публикации в ознакомительных целях.",
+            "url": "https://t.me/hdvbmovie",
+            "category": "Ссылки"
+        }    	
+    ],
+
+	"apps": [
+		{
+			"title": "Обновление контента программы от 10.01.2025 ❗⚠️👇",
+			"description": "Инструкция по работе с программой размещена в конце страницы на вкладке «Все» и на вкладке «Инструкция». Все приложения из нижеследующего списка и предлагаемые к установке, прошли проверку антивирусом Dr.Web Security Space. \n💰💵💳👇👈☠️👆👉❗📺📔⚠️📺📽🎥📄📱📹🎞",
+            "url": "https://tox-3.ru/titox/titox-final.apk",		
+			"category": "O программе"
+		},
+		{
+			"title": "Клиент 4PDA (ru.fourpda.client) 📱",
+			"description": "Официальный мобильный клиент интернет ресурса 4PDA.",
+			"url": "https://tox-3.ru/titox/fourpda-client.apk",				
+			"category": "Браузеры"
+		},	
+		{
+			"title": "Яндекс Браузер (com.yandex.browser.tv) 📺",
+			"description": "Быстрый и безопасный Яндекс Браузер для Андроид ТВ.\nУстановить с apk | Обновить с GP",
+			"url": "https://tox-3.ru/titox/browser-tv-yandex.apk",
+			"app_review": "https://play.google.com/store/apps/details?id=com.yandex.browser.tv&pcampaignid=web_share",			
+			"category": "Браузеры"
+		},
+		{
+			"title": "Генератор частоты (com.boedec.hoel.frequencygenerator) 📱",
+			"description": "Генератор частоты содержит десять высококачественных и удобных инструментов генерации сигналов: Одна частота; Мульти частоты; Ноты; Бинауральные ритмы; Генератор частоты развертки; Генератор шума; Тест басов сабвуферов; Очиститель динамиков; DTMF тоны; Генератор звуковых эффектов.",
+			"url": "https://tox-3.ru/titox/frequencygenerator.apk",
+			"category": "Тестирование"
+		},
+		{
+			"title": "Кинопоиск 2.112.0 (ru.kinopoisk.tv) 📺💰",
+			"description": "Фильмы и сериалы без рекламы, в хорошем качестве и с любимой озвучкой. Подписка Кинопоиск — это новые сериалы и тысячи фильмов. Стабильная версия с большими иконками интерфейса.\nУстановить с apk | Обновить с GP",
+			"url": "https://tox-3.ru/titox/kinopoisk.apk",
+			"app_review": "https://play.google.com/store/apps/details?id=ru.kinopoisk.tv&pcampaignid=web_share",			
+			"category": "Кинозалы"
+		},
+        {
+			"title": "Vimu Media Player 10.70 (net.gtvbox.videoplayer) 📺☠️",
+			"description": "Продвинутый медиаплеер для Android TV и Google TV устройств (телевизоров и ТВ-приставок). Глобальная версия. Модификация.",
+			"url": "https://tox-3.ru/titox/vimu-media-player.apk",
+			"category": "Медиаплееры"
+		},
+		{
+			"title": "Медиаплеер Виму 10.00 (net.gtvbox.vimuhd) 📺",
+			"description": "Продвинутый медиаплеер для Android TV и Google TV устройств (телевизоров и ТВ-приставок). Альтернативная бесплатная версия приложения «ViMu Media Player for TV» для пользователей из РФ с полным функционалом.\nУстановить с apk | Обновить с GP",
+			"url": "https://tox-3.ru/titox/mediapleer-vimu.apk",
+			"app_review": "https://play.google.com/store/apps/details?id=net.gtvbox.vimuhd&pcampaignid=web_share",
+			"category": "Медиаплееры"
+		},
+		{
+			"title": "Меню Выкл. (ru.littlevictor.powermenu)",
+			"description": "Добавляет различные режимы выключения и перезагрузки устройства. Для функционирования программы необходимы права root пользователя.",
+			"url": "https://tox-3.ru/titox/menyu-vykl.apk",			
+			"category": "Система и Утилиты"
+		},
+		{
+			"title": "Сканер QR 2.7.5-P (com.teacapps.barcodescanner.pro) 📱☠️",
+			"description": "Сканируйте все виды QR- и штрих-кодов. Обрабатывайте сканированные данные. Модификация.",
+			"url": "https://tox-3.ru/titox/skaner-qr.apk",			
+			"category": "Система и Утилиты"
     }
   ]
 }
