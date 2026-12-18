@@ -1,5 +1,13 @@
 {
   "apps": [
+     {
+      "title": "SMART MASTER ",
+      "description": "Предоставляю услуги по установке и настройке пишите в TG @Nesquvik предоставляю ссылку на авито",
+      "url": "",
+      "mirror": "",
+      "ver": "LATEST",
+      "category": "ИНФО"
+    },
     {
       "title": "Aptoide ATV ",
       "description": "Алтернативен маркет приложений если нет Google Play (или не работает)",
@@ -48,10 +56,18 @@
       "ver": "3.20.55",
       "category": "Ютуб"
     },
+     {
+      "title": "SmartTUBE",
+      "description": "Рабочий Youtube для CБЕР ТВ,САЛЮТ ТВ и ЯНДЕКС ТВ",
+      "url": "https://www.dropbox.com/scl/fi/als7x2xyushux0idipt0d/SmartTube.apk?rlkey=0iajv4ud8nublfu0nrqq089z6&st=0fzj58ug&dl=1",
+      "mirror": "Smarttube",
+      "ver": "3.20.55",
+      "category": "Ютуб"
+    },
     {
       "title": "BYEBYEDPI",
-      "description": " Обход для просмотра Ютуба (требуется настройка в видеоинструкции YOUTUBE.MP4 ",
-      "url": "https://www.dropbox.com/scl/fi/teapsce7cp1an1kxcsg1z/ByeByeDPI.apk?rlkey=ziki7jvze96sluj00jftkqaac&st=84kqpi3y&dl=1",
+      "description": " Обход для просмотра Ютуба (требуется настройка в видеоинструкции Youtube.MP4) ",
+      "url": "https://www.dropbox.com/scl/fi/mzrkiys64lhbww0v8277x/ByeByeDPI-Plus-0.1.0-universal.apk?rlkey=0xuknmjtzxycxfetmtiad9xu5&st=585rnuas&dl=1",
       "mirror": "byebyedpi",
       "ver": "2.0.0",
       "category": "Ютуб"
